@@ -5,26 +5,24 @@ import { NextResponse } from "next/server";
 export const ADMIN_COOKIE_NAME = "singer_admin_session";
 const SESSION_TTL_SECONDS = 60 * 60 * 24 * 7; // 7 days
 
+function getAdminPassword(): string | null {
+  return process.env.ADMIN_PASSWORD?.trim() || null;
+}
+
 export function isAdminPasswordConfigured(): boolean {
-  return Boolean(process.env.ADMIN_PASSWORD?.trim());
+  return Boolean(getAdminPassword());
 }
 
-function getAdminPassword(): string {
-  return process.env.ADMIN_PASSWORD?.trim() || "anhbui1998!";
+function getSigningSecret(): string | null {
+  const customSecret = process.env.ADMIN_AUTH_SECRET?.trim();
+  if (customSecret) return customSecret;
+
+  const password = getAdminPassword();
+  return password ? `singer-cms-secret:${password}` : null;
 }
 
-function getSigningSecret(): string {
-  return (
-    process.env.ADMIN_AUTH_SECRET?.trim() ||
-    `singer-cms-secret:${getAdminPassword()}`
-  );
-}
-
-function signPayload(payload: string): string {
-  return crypto
-    .createHmac("sha256", getSigningSecret())
-    .update(payload)
-    .digest("hex");
+function signPayload(payload: string, secret: string): string {
+  return crypto.createHmac("sha256", secret).update(payload).digest("hex");
 }
 
 function safeEqual(a: string, b: string): boolean {
@@ -35,19 +33,29 @@ function safeEqual(a: string, b: string): boolean {
 }
 
 export function verifyAdminPassword(input: string): boolean {
-  return safeEqual(input.trim(), getAdminPassword());
+  const configured = getAdminPassword();
+  if (!configured) return false;
+  return safeEqual(input.trim(), configured);
 }
 
 export function createSessionToken(): string {
+  const secret = getSigningSecret();
+  if (!secret) {
+    throw new Error("Biến môi trường ADMIN_PASSWORD chưa được cấu hình.");
+  }
+
   const exp = Math.floor(Date.now() / 1000) + SESSION_TTL_SECONDS;
   const nonce = crypto.randomBytes(12).toString("hex");
   const payload = `${exp}.${nonce}`;
-  const sig = signPayload(payload);
+  const sig = signPayload(payload, secret);
   return `${payload}.${sig}`;
 }
 
 export function verifySessionToken(token: string | undefined): boolean {
   if (!token) return false;
+  const secret = getSigningSecret();
+  if (!secret) return false;
+
   const parts = token.split(".");
   if (parts.length !== 3) return false;
 
@@ -57,7 +65,7 @@ export function verifySessionToken(token: string | undefined): boolean {
     return false;
   }
 
-  const expectedSig = signPayload(`${expStr}.${nonce}`);
+  const expectedSig = signPayload(`${expStr}.${nonce}`, secret);
   return safeEqual(sig, expectedSig);
 }
 

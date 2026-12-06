@@ -7,12 +7,12 @@ import { ArrowLeft, Lock, ShieldAlert } from "lucide-react";
 
 interface AdminLoginProps {
   stageName: string;
-  usingDefaultPassword: boolean;
+  passwordConfigured: boolean;
 }
 
 export default function AdminLogin({
   stageName,
-  usingDefaultPassword,
+  passwordConfigured,
 }: AdminLoginProps) {
   const router = useRouter();
   const [password, setPassword] = useState("");
@@ -73,6 +73,20 @@ export default function AdminLogin({
 
 
 
+        {!passwordConfigured && (
+          <div className="mt-5 flex items-start gap-2.5 border border-amber-500/40 bg-amber-500/10 px-3.5 py-3 text-xs leading-relaxed text-amber-200">
+            <ShieldAlert className="mt-0.5 h-4 w-4 shrink-0 text-amber-400" />
+            <span>
+              Chưa cấu hình biến môi trường{" "}
+              <code className="text-amber-100">ADMIN_PASSWORD</code>. Hãy thêm{" "}
+              <code className="text-amber-100">ADMIN_PASSWORD=...</code> vào
+              file <code className="text-amber-100">.env.local</code> (local)
+              hoặc <strong>Vercel Environment Variables</strong> rồi khởi động
+              lại server.
+            </span>
+          </div>
+        )}
+
         <form onSubmit={handleSubmit} className="mt-6 space-y-4">
           <div>
             <label className="block text-[11px] uppercase tracking-[0.18em] text-muted">
@@ -97,8 +111,8 @@ export default function AdminLogin({
 
           <button
             type="submit"
-            disabled={loading}
-            className="cursor-pointer w-full bg-gold px-6 py-3 text-xs font-medium uppercase tracking-[0.22em] text-obsidian transition-colors hover:bg-gold-hover disabled:opacity-60"
+            disabled={loading || !passwordConfigured}
+            className="cursor-pointer w-full bg-gold px-6 py-3 text-xs font-medium uppercase tracking-[0.22em] text-obsidian transition-colors hover:bg-gold-hover disabled:cursor-not-allowed disabled:opacity-60"
           >
             {loading ? "Đang xác thực..." : "Đăng nhập quản trị"}
           </button>

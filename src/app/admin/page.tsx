@@ -24,7 +24,7 @@ export default async function AdminPage() {
     return (
       <AdminLogin
         stageName={profile.stageName}
-        usingDefaultPassword={!isAdminPasswordConfigured()}
+        passwordConfigured={isAdminPasswordConfigured()}
       />
     );
   }
