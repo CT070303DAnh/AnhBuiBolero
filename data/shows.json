@@ -1,0 +1,53 @@
+[
+  {
+    "id": "show-hcm-dec-2026",
+    "title": "Nocturne Acoustic Night — Đêm Nhạc Giới Thiệu Album",
+    "dateTime": "2026-12-12T20:00:00+07:00",
+    "venue": "Nhà Hát Thành Phố",
+    "city": "TP. Hồ Chí Minh",
+    "status": "upcoming",
+    "ticketUrl": "https://ticketbox.vn",
+    "mapsUrl": "https://maps.google.com/?q=Saigon+Opera+House",
+    "note": "Đêm diễn giới thiệu trọn vẹn 9 ca khúc trong album Ánh Sáng Trong Đêm cùng dàn nhạc dây."
+  },
+  {
+    "id": "show-hn-dec-2026",
+    "title": "Ánh Bùi Live in Hanoi — Phím Đàn Mùa Đông",
+    "dateTime": "2026-12-20T20:00:00+07:00",
+    "venue": "Nhà Hát Hồ Gươm",
+    "city": "Hà Nội",
+    "status": "upcoming",
+    "ticketUrl": "https://ticketbox.vn",
+    "mapsUrl": "https://maps.google.com/?q=Ho+Guom+Opera+Hanoi",
+    "note": "Khách mời đặc biệt sẽ được công bố trước đêm diễn 7 ngày."
+  },
+  {
+    "id": "show-private-jan-2027",
+    "title": "Private Gala Dinner",
+    "dateTime": "2027-01-09T19:30:00+07:00",
+    "venue": "Sự kiện riêng tư",
+    "city": "Đà Nẵng",
+    "status": "private",
+    "note": "Lịch trình đã được đặt kín."
+  },
+  {
+    "id": "show-dalat-jan-2027",
+    "title": "Chiều Trên Đồi Thông — Sunset Live Session",
+    "dateTime": "2027-01-23T17:00:00+07:00",
+    "venue": "Lululola Coffee & Stage",
+    "city": "Đà Lạt",
+    "status": "sold_out",
+    "ticketUrl": "https://ticketbox.vn",
+    "mapsUrl": "https://maps.google.com/?q=Da+Lat",
+    "note": "Toàn bộ hạng vé đã được đặt hết."
+  },
+  {
+    "id": "show-hcm-oct-2026",
+    "title": "Minishow: Một Người Ở Lại",
+    "dateTime": "2026-10-18T20:30:00+07:00",
+    "venue": "Phòng Trà Bến Thành",
+    "city": "TP. Hồ Chí Minh",
+    "status": "sold_out",
+    "note": "Đêm nhạc tri ân khán giả thân thiết."
+  }
+]

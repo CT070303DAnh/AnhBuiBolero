@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+:root {
+  /* Nhung Đêm Phòng Trà — Bolero Luxury Palette */
+  --bg-obsidian: #110d0c;
+  --bg-surface: #1c1513;
+  --bg-elevated: #261d1a;
+  --text-ivory: #f8f2e6;
+  --text-muted: #beb3a5;
+  --accent-gold: #d4af6a;
+  --accent-gold-hover: #e5c585;
+  --accent-burgundy: #7a242d;
+  --border-subtle: rgba(212, 175, 106, 0.14);
+}
+
+@theme inline {
+  --color-obsidian: var(--bg-obsidian);
+  --color-surface: var(--bg-surface);
+  --color-elevated: var(--bg-elevated);
+  --color-ivory: var(--text-ivory);
+  --color-muted: var(--text-muted);
+  --color-gold: var(--accent-gold);
+  --color-gold-hover: var(--accent-gold-hover);
+  --color-burgundy: var(--accent-burgundy);
+  --font-serif: var(--font-cormorant), Georgia, serif;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-obsidian);
+  color: var(--text-ivory);
+}
+
+body {
+  background-color: var(--bg-obsidian);
+  background-image: radial-gradient(
+    ellipse 80% 50% at 50% -10%,
+    rgba(122, 36, 45, 0.16),
+    transparent 65%
+  );
+  color: var(--text-ivory);
+  font-family: var(--font-inter), system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+::selection {
+  background-color: rgba(122, 36, 45, 0.55);
+  color: #f8f2e6;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

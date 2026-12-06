@@ -1,0 +1,90 @@
+[
+  {
+    "id": "vid-1795191845560",
+    "title": "Anh ơi…nhìn gió lên khơi 🎶",
+    "platform": "facebook",
+    "url": "https://www.facebook.com/reel/1546463420419900",
+    "orientation": "portrait",
+    "featured": false
+  },
+  {
+    "id": "vid-1795191806462",
+    "title": "Daily Vlog",
+    "platform": "facebook",
+    "url": "https://www.facebook.com/reel/2086808322207913",
+    "orientation": "portrait",
+    "subtitle": "Vlog nhẹ nhàng chill chill ~",
+    "featured": false
+  },
+  {
+    "id": "vid-1795150928836",
+    "title": "Đám cưới ở quê",
+    "platform": "facebook",
+    "url": "https://www.facebook.com/reel/2088037775184757",
+    "orientation": "portrait",
+    "featured": false
+  },
+  {
+    "id": "vid-1795150904526",
+    "title": "Buổi chiều vừa gặp nhau đây Mà đêm đã nhớ như vậy…♥️",
+    "platform": "facebook",
+    "url": "https://www.facebook.com/reel/2005081223500949",
+    "orientation": "portrait",
+    "subtitle": "Cả nhà cùng thưởng thức 1 đoạn Ánh hát live trong ngày vui của 2 em Phương Anh và Vũ Tuấn nha!!",
+    "featured": false
+  },
+  {
+    "id": "vid-1795150825255",
+    "title": "CÔ GÁI MỞ ĐƯỜNG",
+    "platform": "facebook",
+    "url": "https://www.facebook.com/reel/671707065941059",
+    "orientation": "portrait",
+    "subtitle": "MỪNG ĐẠI LỄ 2-9 🇻🇳",
+    "featured": false
+  },
+  {
+    "id": "vid-1795150791192",
+    "title": "Ngày Đá Đơm Bông - Ánh Bùi, Khánh An",
+    "platform": "facebook",
+    "url": "https://www.facebook.com/reel/1951994905753405",
+    "orientation": "portrait",
+    "subtitle": "Hai Chị Em Song Ca Đáng Yêu Không Cả Nhà?",
+    "featured": true
+  },
+  {
+    "id": "vid-yt-1",
+    "title": "TÀU ANH QUA NÚI - ÁNH BÙI, HẠNH AN | Nhạc Cách Mạng Đi Cùng Năm Tháng",
+    "subtitle": "TÀU ANH QUA NÚI - ÁNH BÙI, HẠNH AN | Nhạc Cách Mạng Đi Cùng Năm Tháng",
+    "platform": "youtube",
+    "url": "https://www.youtube.com/watch?v=Kntmb8j5HII",
+    "orientation": "landscape",
+    "featured": true
+  },
+  {
+    "id": "vid-yt-2",
+    "title": "Nhạc Bolero ÁNH BÙI Mới Nhất 2026 - Nhạc Trữ Tình Phối Mới NGHE NỔI DA GÀ",
+    "subtitle": "Studio Session 2026",
+    "platform": "youtube",
+    "url": "https://www.youtube.com/watch?v=c31l-JBA1ug",
+    "orientation": "landscape",
+    "featured": false
+  },
+  {
+    "id": "vid-yt-3",
+    "title": "XUÂN ĐẸP LÀM SAO - Ánh Bùi, Khánh An | MV Nhạc Xuân 2026 Tết Bính Ngọ",
+    "subtitle": "Đĩa đơn mở đường",
+    "platform": "youtube",
+    "url": "https://www.youtube.com/watch?v=i0CsJMNpM3Y",
+    "orientation": "landscape",
+    "featured": false
+  },
+  {
+    "id": "vid-yt-4",
+    "title": "NGÀY ĐÁ ĐƠM BÔNG - ÁNH BÙI, KHÁNH AN | MV OFFICIAL",
+    "subtitle": "Live Recording",
+    "platform": "youtube",
+    "url": "https://www.youtube.com/watch?v=u1XIjRhKtGg",
+    "orientation": "landscape",
+    "featured": false
+  }
+]

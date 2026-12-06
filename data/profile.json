@@ -1,0 +1,57 @@
+{
+  "stageName": "Ánh Bùi",
+  "tagline": "Giọng Hát Trữ Tình • Bolero & Nhạc Tình Xưa",
+  "shortBio": "Gìn giữ nét đẹp sâu lắng của những tình khúc Bolero vượt thời gian trong không gian phòng trà và sân khấu đương đại sang trọng.",
+  "fullBio": [
+    "Ánh Bùi là giọng ca trữ tình theo đuổi dòng nhạc Bolero và tình khúc vượt thời gian. Với chất giọng ngọt ngào, truyền cảm cùng lối xử lý tinh tế, mỗi đêm diễn của cô mang đến một không gian hoài niệm ấm áp, nơi từng giai điệu chạm thẳng vào ký ức người nghe."
+  ],
+  "heroImage": "https://scontent.fhan14-5.fna.fbcdn.net/v/t39.99422-6/728035848_2516840898780931_2518316032380326603_n.png?stp=dst-jpg_tt6&cstp=mx1280x720&ctp=s1280x720&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cc71e4&_nc_eui2=AeFnbHBg5_bilmAoExSth0slLQWa2lhlDTUtBZraWGUNNTNodhePLGDBV0kutVTYnE_PyQsdyz80Mkfu4TSpeXms&_nc_ohc=RL7LzmOyziAQ7kNvwH-FmlB&_nc_oc=AdqwMxwyJVl5gEjRe85tR1wudsyufnGXmtS-x5sj0WSnEXWGXnyvsbqDRd1RXPOwVqasNaqHppluu5JIu-bx3uCL&_nc_zt=14&_nc_ht=scontent.fhan14-5.fna&_nc_gid=1ggMaxyrVeydA3oxCidEPQ&_nc_ss=7b3a8&oh=00_AQVpJpZL5m7Kj1uprLS0fcDEye14qNbFZrIOk4IvzRuS8Q&oe=6B1AC2A7",
+  "stageImage": "https://scontent.fhan14-3.fna.fbcdn.net/v/t39.30808-6/869975854_2356842181521332_7376736292941779598_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1366&ctp=s2048x1366&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeG2UjCxvjoplEPBcYYuVTTQCqs5aYeBwMEKqzlph4HAwV8ky3-US1cJ5xMz57QlbDG6Q68Qxo-_GSO2tY4LKgK1&_nc_ohc=FlatUtDweKUQ7kNvwGBx6XR&_nc_oc=AdpDNPWLQKXjhX8btLNs4YBpMDdB2I_rxvw-Po47KqesuNION0Q3BTjwjSYHHMK5jjyYJkLG2p9TV9O5PL9h2eLN&_nc_zt=23&_nc_ht=scontent.fhan14-3.fna&_nc_gid=iVB0uX6OWvgzc3hTodbw2Q&_nc_ss=7b3a8&oh=00_AQXbf9XEjH15RdEReWBJTf4yRTX-wMSrapAAO4JN6Lug1A&oe=6B1AC2C8",
+  "managementEmail": "anhbuiduc7777@gmail.com",
+  "managementPhone": "0398121998",
+  "pressKitUrl": "#booking",
+  "socials": {
+    "instagram": "https://www.instagram.com/anhbui_0812?fbclid=IwY2xjawVtUJdleHRuA2FlbQIxMABwZG9mBWJyaWQRMXgycmJRVTc3S3E1dFljak9zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfyVy7CvqaUSRtm4R904HdXFGUa1htePFhasWSoJwiHQ3-nXLAcvIg6qxYkJs_aem_eLZVzSfH9BNCinS3jJ6ZEQ",
+    "youtube": "https://www.youtube.com/@anhbuiofficial",
+    "spotify": "https://open.spotify.com",
+    "facebook": "https://www.facebook.com/csanhbui",
+    "tiktok": "https://www.tiktok.com/@anhbui0812?fbclid=IwY2xjawVtUKxleHRuA2FlbQIxMABwZG9mBWJyaWQRMXgycmJRVTc3S3E1dFljak9zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfyVy7CvqaUSRtm4R904HdXFGUa1htePFhasWSoJwiHQ3-nXLAcvIg6qxYkJs_aem_eLZVzSfH9BNCinS3jJ6ZEQ"
+  },
+  "highlights": [
+    {
+      "label": "Đêm diễn Solo",
+      "value": "24+"
+    },
+    {
+      "label": "Lượt xem trên các nền tảng",
+      "value": "20M+ views"
+    },
+    {
+      "label": "Album & EP",
+      "value": "04"
+    },
+    {
+      "label": "Thành phố lưu diễn",
+      "value": "10+"
+    }
+  ],
+  "siteCopy": {
+    "scheduleEyebrow": "Live Performances",
+    "scheduleTitle": "Lịch Trình Diễn",
+    "musicEyebrow": "Discography & Releases",
+    "musicTitle": "Âm Nhạc & Tuyển Tập",
+    "musicDescription": "Các sản phẩm phòng thu và bản ghi hình trực tiếp được tuyển chọn — lắng nghe trên Spotify, Apple Music và YouTube.",
+    "videosEyebrow": "Featured Videos & Social Showcase",
+    "videosTitle": "Sản Phẩm & Video Nổi Bật",
+    "videosDescription": "Tuyển tập MV, sân khấu phòng trà và khoảnh khắc biểu diễn mới nhất được nhúng trực tiếp từ YouTube, Facebook và TikTok.",
+    "galleryEyebrow": "Visual Archive",
+    "galleryTitle": "Hình Ảnh & Sân Khấu",
+    "galleryDescription": "Lưu giữ những khoảnh khắc nghệ thuật từ bộ ảnh editorial đến ánh đèn sân khấu nhà hát. Nhấn vào từng ảnh để xem toàn màn hình.",
+    "aboutEyebrow": "Biography & Artistic Vision",
+    "aboutTitle": "Câu Chuyện Nghệ Thuật",
+    "epkDescription": "Dành cho báo chí, đối tác truyền thông & ban tổ chức sự kiện: bộ ảnh độ phân giải cao, tiểu sử chính thức và rider kỹ thuật sân khấu.",
+    "bookingEyebrow": "Booking & Inquiries",
+    "bookingTitle": "Liên Hệ Đặt Lịch",
+    "bookingDescription": "Dành cho đơn vị tổ chức sự kiện, nhãn hàng, phòng trà và đối tác truyền thông. Đội ngũ quản lý sẽ phản hồi trong vòng 24 giờ làm việc."
+  }
+}

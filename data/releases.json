@@ -1,0 +1,47 @@
+[
+  {
+    "id": "anh-sang-trong-dem",
+    "title": "Liên Khúc NHẠC TRỮ TÌNH BOLERO",
+    "type": "EP",
+    "year": "2026",
+    "duration": "70 phút • 9 ca khúc",
+    "coverImage": "https://i.ytimg.com/vi/hD-4D4haeG8/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCI63ay7aAB0xH1Ab6fDyLzlVxiug",
+    "description": "Nàng Thơ Bolero ÁNH BÙI Mới Nhất 2026 - Liên Khúc NHẠC TRỮ TÌNH BOLERO Giọng Ca Ngọt Như Mía Lùi\n#anhbui #nangthobolero",
+    "featured": true,
+    "links": {
+      "spotify": "https://open.spotify.com",
+      "appleMusic": "https://music.apple.com",
+      "youtube": "https://www.youtube.com/watch?v=hD-4D4haeG8"
+    }
+  },
+  {
+    "id": "phim-dan-mua-thu",
+    "title": "Nhạc Bolero ÁNH BÙI Mới Nhất 2026",
+    "type": "Live Session",
+    "year": "2026",
+    "duration": "14 phút • 3 bản thu mộc",
+    "coverImage": "https://i.ytimg.com/vi/c31l-JBA1ug/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBhLaZO5an_rBJClBjDVwsh1B1hBA",
+    "description": "Nhạc Trữ Tình Phối Mới NGHE NỔI DA GÀ",
+    "links": {
+      "spotify": "https://open.spotify.com",
+      "appleMusic": "https://music.apple.com",
+      "youtube": "https://www.youtube.com/watch?v=c31l-JBA1ug&t=5s"
+    },
+    "featured": true
+  },
+  {
+    "id": "mot-nguoi-o-lai",
+    "title": "THIÊN ĐƯỜNG ÁI ÂN",
+    "type": "Single",
+    "year": "2026",
+    "duration": "3:10",
+    "coverImage": "https://i.ytimg.com/vi/SrcaYiUGpIs/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDVzRUfRtZziUMgA_uVI_PidtnUKw",
+    "description": "THIÊN ĐƯỜNG ÁI ÂN (Sáng tác: Lam Phương) - ÁNH BÙI | MV OFFICIAL",
+    "links": {
+      "spotify": "https://open.spotify.com",
+      "appleMusic": "https://music.apple.com",
+      "youtube": "https://www.youtube.com/watch?v=SrcaYiUGpIs"
+    },
+    "featured": false
+  }
+]
